@@ -1,9 +1,9 @@
 cask "stage5-translator" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.36.1"
-  sha256 arm:   "d17a52169127c5ca9af4ca7a876e3922911a8c0288264cbc02d953bd0b21cb57",
-         intel: "0e444ce3631f2fed4a6ac59469983f1d19ea52f0756ea508f24ef1a23fabcff3"
+  version "1.36.2"
+  sha256 arm:   "1db278fa3d310f233619e4bb0950323f9705fc079186cf0b9b40be3afd0bb031",
+         intel: "445f2f133f5422fb625aff2bf638131794fe4ac02dbe938d00ae5879c111036f"
 
   url "https://github.com/mikey1384/translator/releases/download/v#{version}/Translator-#{version}-darwin-#{arch}.zip",
       verified: "github.com/mikey1384/translator/"
